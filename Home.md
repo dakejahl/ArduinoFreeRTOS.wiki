@@ -12,7 +12,8 @@ Microcontroller | ATmega328
 Operating  | 5V
 Operating  | 5V
 Operating  | 5V
-
+Operating  | 5V
+Operating  | 5V
 ## Features of the Arduino UNO:
 * Microcontroller: ATmega328<br/>
 * Operating Voltage: 5V<br/>
