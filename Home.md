@@ -1,5 +1,9 @@
-## Things to be aware of
-• FreeRTOS on Arduino uses the WDT (watchdog timer) for the `SYSTICK`. This runs from a 128KHz on-chip oscillator, and default configures the fastest prescaler value (2^11 -> 2048). **This means we only have real-time resolution of 15ms!!!.** (62hz)
+# Mission
+- Practice utilizing the feature set of FreeRTOS on a friendly platform (Arduino).
+- Learn the `platformio` build system and implement a basic software framework which can be ported to a variety of boards.
+- Use this basic framework to quickly develop firmware for a variety of applications.
+## Things to be aware of:
+-  FreeRTOS on Arduino uses the WDT (watchdog timer) for the `SYSTICK`. This runs from a 128KHz on-chip oscillator, and default configures the fastest prescaler value (2^11 -> 2048). **This means we only have real-time resolution of 15ms!!!.** (62hz)
 
 From a forum: _"the Arduino environment captureing all the timers
 until after code startup. Makeing them unavailable to FreeRTOS when it
